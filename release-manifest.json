@@ -1,13 +1,13 @@
 {
   "repo": "zennoct/teddyboy",
-  "version": "0.5.5-11",
-  "tag": "v0.5.5-11",
+  "version": "0.6.0",
+  "tag": "v0.6.0",
   "releasedAt": "2026-12-30",
   "minHelperVersion": "4.0.0",
   "splashPosterPath": "assets/splash-v1.webp",
   "cardPath": "latest/card.json",
   "worldbookPath": "latest/worldbook.json",
   "changelog": [
-    "修复播放器热更未刷新歌单缓存的问题（升级播放器版本至 2.2.0 并立即持久化 v4 歌单迁移）"
+    "同步发布 v0.6.0 角色卡与世界书更新。"
   ]
 }
