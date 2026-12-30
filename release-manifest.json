@@ -1,13 +1,13 @@
 {
   "repo": "zennoct/teddyboy",
-  "version": "0.5.5-7",
-  "tag": "v0.5.5-7",
+  "version": "0.5.5-8",
+  "tag": "v0.5.5-8",
   "releasedAt": "2026-12-30",
   "minHelperVersion": "4.0.0",
   "splashPosterPath": "assets/splash-v1.webp",
   "cardPath": "latest/card.json",
   "worldbookPath": "latest/worldbook.json",
   "changelog": [
-    "同步发布 v0.5.5-7 角色卡与世界书更新。"
+    "同步发布 v0.5.5-8 角色卡与世界书更新。"
   ]
 }
