@@ -1,13 +1,13 @@
 {
   "repo": "zennoct/teddyboy",
-  "version": "0.5.5-9",
-  "tag": "v0.5.5-9",
+  "version": "0.5.5-10",
+  "tag": "v0.5.5-10",
   "releasedAt": "2026-12-30",
   "minHelperVersion": "4.0.0",
   "splashPosterPath": "assets/splash-v1.webp",
   "cardPath": "latest/card.json",
   "worldbookPath": "latest/worldbook.json",
   "changelog": [
-    "在线更新链路空升级测试（v0.5.5-8 → v0.5.5-9）"
+    "歌单调整：《围城》(Kolor) 替换 Stranger Than Heaven 并移至日常第 2 位；For Whose Sake 移至战斗歌单"
   ]
 }
